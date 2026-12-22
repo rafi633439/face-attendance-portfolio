@@ -56,92 +56,114 @@ The system uses facial recognition and liveness detection to support secure empl
 
 
 
-\## Application Screenshots
 
+## Application Screenshots
 
+The following screenshots showcase the user interface and major features of AttendPro.
 
-The following screenshots demonstrate the user interface and major modules of AttendPro.
+### 1. Authentication & Dashboard
 
+<table>
+  <tr>
+    <td align="center">
+      <strong>Login</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/login.jpeg" width="300"/>
+    </td>
+    <td align="center">
+      <strong>Dashboard</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/dashboard.jpeg" width="300"/>
+    </td>
+  </tr>
+</table>
 
+### 2. Employee Management
 
-\### 1. Authentication \& Dashboard
+<table>
+  <tr>
+    <td align="center">
+      <strong>Employee List</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/employee-list.jpeg" width="300"/>
+    </td>
+    <td align="center">
+      <strong>Attendance</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance.jpeg" width="300"/>
+    </td>
+  </tr>
+</table>
 
+### 3. Face Recognition
 
+<table>
+  <tr>
+    <td align="center">
+      <strong>Face Enrollment</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/face-enrollment.jpeg" width="300"/>
+    </td>
+    <td align="center">
+      <strong>Face Registration</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/face-registration.jpeg" width="300"/>
+    </td>
+  </tr>
+</table>
 
-| Login Screen | Dashboard |
+### 4. Attendance Management
 
-|---|---|
+<table>
+  <tr>
+    <td align="center">
+      <strong>Attendance History</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance-history.jpeg" width="300"/>
+    </td>
+    <td align="center">
+      <strong>Attendance Reports</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance-reports.jpeg" width="300"/>
+    </td>
+  </tr>
+</table>
 
-| ![Login](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/login.jpeg) | ![Dashboard](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/dashboard.jpeg) |
+### 5. Leave Management
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/leave-management.jpeg" width="300"/>
+</p>
 
+### 6. Office Settings
 
-\### 2. Employee Management
+<table>
+  <tr>
+    <td align="center">
+      <strong>Settings 1</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-1.jpeg" width="200"/>
+    </td>
+    <td align="center">
+      <strong>Settings 2</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-2.jpeg" width="200"/>
+    </td>
+    <td align="center">
+      <strong>Settings 3</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-3.jpeg" width="200"/>
+    </td>
+  </tr>
+</table>
 
+### 7. Payroll Management
 
-
-| Employee List | Attendance |
-
-|---|---|
-
-| ![Employee List](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/employee-list.jpeg) | ![Attendance](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance.jpeg) |
-
-
-
-\### 3. Face Recognition
-
-
-
-| Face Enrollment | Face Registration |
-
-|---|---|
-
-| ![Face Enrollment](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/face-enrollment.jpeg) | ![Face Registration](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/face-registration.jpeg) |
-
-
-
-\### 4. Attendance Management
-
-
-
-| Attendance History | Attendance Reports |
-
-|---|---|
-
-| ![Attendance History](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance-history.jpeg) | ![Attendance Reports](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance-reports.jpeg) |
-
-
-
-\### 5. Leave Management
-
-
-
-![Leave Management](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/leave-management.jpeg)
-
-
-
-\### 6. Office Settings
-
-
-
-| Settings 1 | Settings 2 | Settings 3 |
-
-|---|---|---|
-
-| ![Office Settings 1](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-1.jpeg) | ![Office Settings 2](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-2.jpeg) | ![Office Settings 3](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-3.jpeg) |
-
-
-
-\### 7. Payroll Management
-
-
-
-| Payroll 1 | Payroll 2 | Payroll 3 |
-
-|---|---|---|
-
-| ![Payroll 1](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-1.jpeg) | ![Payroll 2](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-2.jpeg) | ![Payroll 3](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-3.jpeg) |
-
+<table>
+  <tr>
+    <td align="center">
+      <strong>Payroll 1</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-1.jpeg" width="200"/>
+    </td>
+    <td align="center">
+      <strong>Payroll 2</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-2.jpeg" width="200"/>
+    </td>
+    <td align="center">
+      <strong>Payroll 3</strong><br/>
+      <img src="https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-3.jpeg" width="200"/>
+    </td>
+  </tr>
+</table>
 
 
 \## System Architecture
