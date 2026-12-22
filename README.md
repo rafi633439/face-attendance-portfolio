@@ -1,61 +1,51 @@
-﻿\# AttendPro â€“ AI-Powered Employee Attendance \& Payroll System
+# AttendPro – AI-Powered Employee Attendance & Payroll Management System
 
+AttendPro is an AI-powered employee attendance and payroll management system designed to simplify workforce management through facial recognition technology.
 
+The system combines a Flutter mobile application, a Spring Boot backend, and a Python-based face recognition service to provide secure, efficient, and modern employee management.
 
-AttendPro is an AI-powered employee attendance and payroll management system designed to simplify workforce management through face recognition technology.
+This repository serves as the public portfolio and project showcase for AttendPro, featuring application screenshots, system architecture, technologies, and project documentation.
 
+---
 
+## Project Overview
 
-The project combines a Flutter mobile application, a Spring Boot backend, and a Python-based face recognition service to provide a modern attendance management solution.
+AttendPro is designed to help organizations manage their workforce through a centralized employee management platform.
 
+The system integrates facial recognition, liveness detection, attendance tracking, leave management, office configuration, and payroll operations.
 
+Its multi-service architecture separates mobile application functionality, backend business logic, database management, and AI-powered facial verification.
 
-This repository serves as the public portfolio and project showcase for AttendPro.
+## Key Features
 
+### AI-Powered Face Recognition
+- **Face Recognition Attendance** – Employee identity verification using facial recognition.
+- **Face Liveness Detection** – Facial liveness verification to help detect presentation attacks.
+- **Face Anti-Spoofing** – Detection of fake face presentations.
+- **Face Enrollment** – Register employee facial data for recognition.
 
+### Employee & Attendance Management
+- **Employee Management** – Manage employee profiles and information.
+- **Attendance Management** – Record employee check-in and check-out.
+- **Attendance History** – Review individual attendance records.
+- **Attendance Reports** – Monitor attendance summaries and reports.
 
-\## Project Overview
+### Leave & Office Management
+- **Leave Management** – Manage leave requests and approval workflows.
+- **Office Settings** – Configure office schedules, weekly holidays, and attendance rules.
+- **Attendance Rules** – Support configurable attendance timing and late attendance rules.
 
+### Payroll Management
+- **Payroll Calculation** – Calculate monthly salary and applicable deductions.
+- **Deduction Management** – Handle attendance-related and other applicable deductions.
+- **Payment Tracking** – Track employee payroll payment information.
 
+### Application Security
+- **JWT Authentication** – Secure application access through token-based authentication.
+- **Password Security** – BCrypt password hashing.
+- **Face Data Protection** – AES/GCM encryption for stored face templates.
 
-AttendPro is designed to help organizations manage employee attendance, employee information, leave requests, office settings, and payroll operations through a centralized system.
-
-
-
-The system uses facial recognition and liveness detection to support secure employee attendance verification.
-
-
-
-\## Key Features
-
-
-
-\- \*\*Face Recognition Attendance\*\* â€“ Employee identity verification using facial recognition.
-
-\- \*\*Face Liveness Detection\*\* â€“ Anti-spoofing verification to help detect fake face presentations.
-
-\- \*\*Employee Management\*\* â€“ Manage employee profiles and information.
-
-\- \*\*Face Enrollment\*\* â€“ Register employee facial data for recognition.
-
-\- \*\*Attendance Management\*\* â€“ Record employee check-in and check-out.
-
-\- \*\*Attendance History\*\* â€“ Review individual attendance records.
-
-\- \*\*Attendance Reports\*\* â€“ Monitor attendance summaries and reports.
-
-\- \*\*Leave Management\*\* â€“ Manage leave requests and approval workflows.
-
-\- \*\*Office Settings\*\* â€“ Configure office schedules, weekly holidays, and attendance rules.
-
-\- \*\*Payroll Management\*\* â€“ Calculate monthly salary and applicable deductions.
-
-\- \*\*Payment Tracking\*\* â€“ Track employee payroll payment information.
-
-\- \*\*JWT Authentication\*\* â€“ Secure application access through token-based authentication.
-
-
-
+---
 
 ## Application Screenshots
 
@@ -165,248 +155,161 @@ The following screenshots showcase the user interface and major features of Atte
   </tr>
 </table>
 
+---
 
-\## System Architecture
-
-
+## System Architecture
 
 AttendPro follows a multi-service architecture in which each component has a dedicated responsibility.
 
+```mermaid
+flowchart TD
+    A[Flutter Mobile Application]
+    B[Spring Boot Backend]
+    C[(PostgreSQL Database)]
+    D[Python Face Recognition Service]
 
+    A -->|REST API| B
+    B <--> C
+    B -->|Face Verification API| D
 
-```text
-
-&#x20;                Flutter Mobile Application
-
-&#x20;                           |
-
-&#x20;                           | REST API
-
-&#x20;                           |
-
-&#x20;                           v
-
-&#x20;                  Spring Boot Backend
-
-&#x20;                           |
-
-&#x20;                  +--------+--------+
-
-&#x20;                  |                 |
-
-&#x20;                  v                 v
-
-&#x20;             PostgreSQL      Python Face Service
-
-&#x20;                                   |
-
-&#x20;                                 FastAPI
-
-&#x20;                                   |
-
-&#x20;                        +----------+----------+
-
-&#x20;                        |          |          |
-
-&#x20;                        v          v          v
-
-&#x20;                      SCRFD     ArcFace   MiniFASNet
-
+    D --> E[SCRFD Face Detection]
+    D --> F[ArcFace Recognition]
+    D --> G[MiniFASNetV1SE Anti-Spoofing]
+    D --> H[MediaPipe Face Landmarker]
 ```
 
-
-
-\### Architecture Components
-
-
+### Architecture Components
 
 | Component | Technology | Responsibility |
-
 |---|---|---|
-
-| Mobile Application | Flutter \& Dart | User interface and attendance operations |
-
-| Backend API | Java \& Spring Boot | Business logic, authentication, and data management |
-
+| Mobile Application | Flutter & Dart | User interface and attendance operations |
+| Backend API | Java & Spring Boot | Business logic, authentication, and data management |
 | Database | PostgreSQL | Persistent application data |
+| Face Recognition Service | Python & FastAPI | Face detection, recognition, and liveness verification |
 
-| Face Recognition Service | Python \& FastAPI | Face detection, recognition, and liveness verification |
+---
 
+## AI & Face Recognition Technologies
 
-
-\## AI \& Face Recognition Technologies
-
-
-
-The face recognition service uses multiple models for different stages of facial verification.
-
-
+The face recognition service uses multiple models and technologies for different stages of facial verification.
 
 | Model / Technology | Purpose |
-
 |---|---|
-
 | SCRFD | Face Detection |
-
 | ArcFace | Face Recognition and Facial Feature Embedding |
-
-| MiniFASNetV1SE | Face Anti-Spoofing and Liveness Detection |
-
-| buffalo\_l | InsightFace Model Pack |
-
-
-
-\### Face Verification Workflow
-
-
-
-1\. An employee captures a face image through the mobile application.
-
-2\. The request is sent to the Spring Boot backend.
-
-3\. The backend communicates with the Python face recognition service.
-
-4\. SCRFD detects the face.
-
-5\. MiniFASNetV1SE performs liveness verification.
-
-6\. ArcFace extracts facial embeddings for identity verification.
-
-7\. The verification result is returned to the backend.
-
-8\. The backend processes the attendance operation.
-
-
-
-\## Technology Stack
-
-
-
-\### Mobile Application
-
-\- Flutter
-
-\- Dart
-
-\- Riverpod
-
-\- REST API Integration
-
-
-
-\### Backend
-
-\- Java
-
-\- Spring Boot
-
-\- Spring Security
-
-\- JWT Authentication
-
-\- PostgreSQL
-
-\- JPA / Hibernate
-
-
-
-\### Face Recognition Service
-
-\- Python
-
-\- FastAPI
-
-\- InsightFace
-
-\- SCRFD
-
-\- ArcFace
-
-\- MiniFASNetV1SE
-
-
-
-\## Security
-
-
-
-Security considerations implemented in the system include:
-
-
-
-\- JWT-based authentication.
-
-\- Password hashing using BCrypt.
-
-\- AES/GCM encryption for stored face templates.
-
-\- Face liveness verification.
-
-\- Controlled communication between application services.
-
-
-
-\## Project Components
-
-
-
-AttendPro is developed as three separate components:
-
-
-
-| Component | Technology | Repository Status |
-
+| MiniFASNetV1SE | Face Anti-Spoofing |
+| MediaPipe Face Landmarker | Facial Landmark Detection and Liveness Processing |
+| buffalo_l | InsightFace Model Pack |
+
+### Face Verification Workflow
+
+1. An employee captures a face image through the mobile application.
+2. The request is sent to the Spring Boot backend.
+3. The backend communicates with the Python face recognition service.
+4. SCRFD detects the face in the submitted image.
+5. The anti-spoofing model evaluates whether the face presentation is genuine.
+6. The liveness service processes facial landmarks and liveness-related signals.
+7. ArcFace extracts facial embeddings for identity verification.
+8. The verification result is returned to the backend.
+9. The backend processes the attendance operation according to the verification result and attendance rules.
+
+---
+
+## Technology Stack
+
+### Mobile Application
+- Flutter
+- Dart
+- Riverpod
+- REST API Integration
+
+### Backend
+- Java
+- Spring Boot
+- Spring Security
+- JWT Authentication
+- PostgreSQL
+- JPA / Hibernate
+- BCrypt
+
+### Face Recognition Service
+- Python 3.11
+- FastAPI
+- InsightFace
+- SCRFD
+- ArcFace
+- ONNX Runtime
+- MiniFASNetV1SE
+- MediaPipe
+- OpenCV
+- NumPy
+
+---
+
+## Security Architecture
+
+Security and privacy are important considerations in AttendPro.
+
+Implemented security mechanisms include:
+
+- **JWT Authentication:** Token-based authentication for secured application access.
+- **BCrypt Password Hashing:** Secure password storage.
+- **AES/GCM Encryption:** Encryption of stored facial templates.
+- **Face Liveness Verification:** Additional verification against fake face presentations.
+- **Anti-Spoofing Detection:** Model-based evaluation of face presentation authenticity.
+- **Backend-Controlled Operations:** Attendance and business operations are processed through the backend API.
+
+---
+
+## Project Repositories
+
+AttendPro is organized into three independent technical components, each maintained in its own GitHub repository.
+
+| Component | Technology | Repository |
 |---|---|---|
+| Mobile Application | Flutter & Dart | [face-attendance](https://github.com/rafi633439/face-attendance) |
+| Backend API | Java & Spring Boot | [face-attendance-backend](https://github.com/rafi633439/face-attendance-backend) |
+| Face Recognition Service | Python & FastAPI | [face-attendance-service-python](https://github.com/rafi633439/face-attendance-service-python) |
 
-| Mobile Application | Flutter | Maintained separately |
+**Note:** All three source-code repositories are private. This public repository contains project documentation and application screenshots only. Source code and AI model files are maintained separately.
 
-| Backend API | Spring Boot | Maintained separately |
+---
 
-| Face Recognition Service | Python \& FastAPI | Maintained separately |
+## Project Status
 
+**Under Development**
 
+AttendPro is being developed as a complete employee attendance and payroll management solution.
 
-\*\*Note:\*\* This public repository contains project documentation and application screenshots only. The application source code, backend source code, and Python face recognition service are not included.
+Current development includes:
 
+- Flutter mobile application and user interface.
+- Spring Boot backend and REST API.
+- Python-based face recognition service.
+- Face recognition, liveness, and anti-spoofing model integration.
+- Mobile attendance workflow testing.
+- Employee, leave, attendance, and payroll management functionality.
 
+Further development, testing, and deployment improvements are ongoing.
 
-\## Project Status
+---
 
+## Future Roadmap
 
+Planned improvements include:
 
-\*\*Under Development\*\*
+- Further optimization of face recognition performance.
+- Enhanced anti-spoofing capabilities.
+- Production-ready deployment and hosting.
+- Improved attendance analytics and reporting.
+- Additional payroll and reporting improvements.
+- Further system performance and security enhancements.
 
+---
 
+## Developer
 
-AttendPro is being developed as a complete employee attendance and payroll management solution. Additional improvements and features are being implemented progressively.
+**AttendPro – AI-Powered Employee Attendance & Payroll Management System**
 
-
-
-\## Future Improvements
-
-
-
-\- Further optimization of face recognition.
-
-\- Enhanced anti-spoofing capabilities.
-
-\- Production-ready deployment.
-
-\- Advanced attendance analytics.
-
-\- Additional payroll and reporting features.
-
-
-
-\## Developer
-
-
-
-\*\*AttendPro â€“ Smart Employee Attendance \& Payroll System\*\*
-
-
-
-Developed using Flutter, Spring Boot, Python, and AI-powered face recognition technologies.
-
-
+Developed using Flutter, Java, Spring Boot, Python, and AI-powered facial recognition technologies.
 
