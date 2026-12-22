@@ -1,4 +1,4 @@
-\# AttendPro – AI-Powered Employee Attendance \& Payroll System
+﻿\# AttendPro â€“ AI-Powered Employee Attendance \& Payroll System
 
 
 
@@ -30,29 +30,29 @@ The system uses facial recognition and liveness detection to support secure empl
 
 
 
-\- \*\*Face Recognition Attendance\*\* – Employee identity verification using facial recognition.
+\- \*\*Face Recognition Attendance\*\* â€“ Employee identity verification using facial recognition.
 
-\- \*\*Face Liveness Detection\*\* – Anti-spoofing verification to help detect fake face presentations.
+\- \*\*Face Liveness Detection\*\* â€“ Anti-spoofing verification to help detect fake face presentations.
 
-\- \*\*Employee Management\*\* – Manage employee profiles and information.
+\- \*\*Employee Management\*\* â€“ Manage employee profiles and information.
 
-\- \*\*Face Enrollment\*\* – Register employee facial data for recognition.
+\- \*\*Face Enrollment\*\* â€“ Register employee facial data for recognition.
 
-\- \*\*Attendance Management\*\* – Record employee check-in and check-out.
+\- \*\*Attendance Management\*\* â€“ Record employee check-in and check-out.
 
-\- \*\*Attendance History\*\* – Review individual attendance records.
+\- \*\*Attendance History\*\* â€“ Review individual attendance records.
 
-\- \*\*Attendance Reports\*\* – Monitor attendance summaries and reports.
+\- \*\*Attendance Reports\*\* â€“ Monitor attendance summaries and reports.
 
-\- \*\*Leave Management\*\* – Manage leave requests and approval workflows.
+\- \*\*Leave Management\*\* â€“ Manage leave requests and approval workflows.
 
-\- \*\*Office Settings\*\* – Configure office schedules, weekly holidays, and attendance rules.
+\- \*\*Office Settings\*\* â€“ Configure office schedules, weekly holidays, and attendance rules.
 
-\- \*\*Payroll Management\*\* – Calculate monthly salary and applicable deductions.
+\- \*\*Payroll Management\*\* â€“ Calculate monthly salary and applicable deductions.
 
-\- \*\*Payment Tracking\*\* – Track employee payroll payment information.
+\- \*\*Payment Tracking\*\* â€“ Track employee payroll payment information.
 
-\- \*\*JWT Authentication\*\* – Secure application access through token-based authentication.
+\- \*\*JWT Authentication\*\* â€“ Secure application access through token-based authentication.
 
 
 
@@ -72,7 +72,7 @@ The following screenshots demonstrate the user interface and major modules of At
 
 |---|---|
 
-| !\[Login](screenshots/login.jpeg) | !\[Dashboard](screenshots/dashboard.jpeg) |
+| ![Login](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/login.jpeg) | ![Dashboard](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/dashboard.jpeg) |
 
 
 
@@ -84,7 +84,7 @@ The following screenshots demonstrate the user interface and major modules of At
 
 |---|---|
 
-| !\[Employee List](screenshots/employee-list.jpeg) | !\[Attendance](screenshots/attendance.jpeg) |
+| ![Employee List](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/employee-list.jpeg) | ![Attendance](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance.jpeg) |
 
 
 
@@ -96,7 +96,7 @@ The following screenshots demonstrate the user interface and major modules of At
 
 |---|---|
 
-| !\[Face Enrollment](screenshots/face-enrollment.jpeg) | !\[Face Registration](screenshots/face-registration.jpeg) |
+| ![Face Enrollment](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/face-enrollment.jpeg) | ![Face Registration](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/face-registration.jpeg) |
 
 
 
@@ -108,7 +108,7 @@ The following screenshots demonstrate the user interface and major modules of At
 
 |---|---|
 
-| !\[Attendance History](screenshots/attendance-history.jpeg) | !\[Attendance Reports](screenshots/attendance-reports.jpeg) |
+| ![Attendance History](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance-history.jpeg) | ![Attendance Reports](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/attendance-reports.jpeg) |
 
 
 
@@ -116,7 +116,7 @@ The following screenshots demonstrate the user interface and major modules of At
 
 
 
-!\[Leave Management](screenshots/leave-management.jpeg)
+![Leave Management](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/leave-management.jpeg)
 
 
 
@@ -128,7 +128,7 @@ The following screenshots demonstrate the user interface and major modules of At
 
 |---|---|---|
 
-| !\[Office Settings 1](screenshots/office-settings-1.jpeg) | !\[Office Settings 2](screenshots/office-settings-2.jpeg) | !\[Office Settings 3](screenshots/office-settings-3.jpeg) |
+| ![Office Settings 1](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-1.jpeg) | ![Office Settings 2](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-2.jpeg) | ![Office Settings 3](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/office-settings-3.jpeg) |
 
 
 
@@ -140,7 +140,7 @@ The following screenshots demonstrate the user interface and major modules of At
 
 |---|---|---|
 
-| !\[Payroll 1](screenshots/payroll-1.jpeg) | !\[Payroll 2](screenshots/payroll-2.jpeg) | !\[Payroll 3](screenshots/payroll-3.jpeg) |
+| ![Payroll 1](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-1.jpeg) | ![Payroll 2](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-2.jpeg) | ![Payroll 3](https://raw.githubusercontent.com/rafi633439/face-attendance-portfolio/main/screenshots/payroll-3.jpeg) |
 
 
 
@@ -380,9 +380,11 @@ AttendPro is being developed as a complete employee attendance and payroll manag
 
 
 
-\*\*AttendPro – Smart Employee Attendance \& Payroll System\*\*
+\*\*AttendPro â€“ Smart Employee Attendance \& Payroll System\*\*
 
 
 
 Developed using Flutter, Spring Boot, Python, and AI-powered face recognition technologies.
+
+
 
